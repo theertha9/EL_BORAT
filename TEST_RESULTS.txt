@@ -1,0 +1,14 @@
+test_fake_live_and_stop (test_workstation.WorkstationTests.test_fake_live_and_stop) ... ok
+test_live_timing_reject (test_workstation.WorkstationTests.test_live_timing_reject) ... ok
+test_ntc (test_workstation.WorkstationTests.test_ntc) ... ok
+test_sample_and_import (test_workstation.WorkstationTests.test_sample_and_import) ... ok
+test_sweep (test_workstation.WorkstationTests.test_sweep) ... ok
+test_unverified_calibration (test_workstation.WorkstationTests.test_unverified_calibration) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 3.875s
+
+OK
+
+Tkinter GUI smoke test: sample mode launched and generated report and plots under Xvfb.
+Actual ExpEYES USB/hardware not tested.
