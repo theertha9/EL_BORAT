@@ -1,0 +1,73 @@
+{
+  "points": 321,
+  "residual_rms_ua": 0.30486079560986173,
+  "raw_peak_to_peak_ua": 34.30584974434427,
+  "peaks": [
+    {
+      "cycle": 1,
+      "branch": "forward",
+      "kind": "anodic",
+      "raw": {
+        "potential_v": 0.2553938447776311,
+        "current_ua": 17.5908475964199,
+        "prominence_ua": 18.09708036700582
+      },
+      "filtered": {
+        "potential_v": 0.2500016771349398,
+        "current_ua": 17.12751856351545,
+        "prominence_ua": 17.16643175335705
+      },
+      "shift_v": 0.005392167642691292,
+      "current_change_pct": 2.63392102265012,
+      "filter_pass": true
+    },
+    {
+      "cycle": 1,
+      "branch": "forward",
+      "kind": "cathodic",
+      "raw": null,
+      "filtered": null,
+      "shift_v": null,
+      "current_change_pct": null,
+      "filter_pass": null
+    },
+    {
+      "cycle": 1,
+      "branch": "reverse",
+      "kind": "anodic",
+      "raw": null,
+      "filtered": null,
+      "shift_v": null,
+      "current_change_pct": null,
+      "filter_pass": null
+    },
+    {
+      "cycle": 1,
+      "branch": "reverse",
+      "kind": "cathodic",
+      "raw": {
+        "potential_v": 0.1593637035995168,
+        "current_ua": -16.715002147924373,
+        "prominence_ua": 17.296095710838355
+      },
+      "filtered": {
+        "potential_v": 0.1593637035995168,
+        "current_ua": -16.60747192374981,
+        "prominence_ua": 16.84818955737499
+      },
+      "shift_v": 0.0,
+      "current_change_pct": 0.6433156467641661,
+      "filter_pass": true
+    }
+  ],
+  "inferred_branches": false,
+  "duration_s": 32.0,
+  "net_charge_uc": 1.2016808039268128,
+  "achieved_command_rate_v_s": 0.05,
+  "temperature": {
+    "count": 321,
+    "min_c": 25.15,
+    "max_c": 25.15,
+    "mean_c": 25.150000000000006
+  }
+}
